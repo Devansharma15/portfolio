@@ -1,10 +1,9 @@
 "use client";
 import React from 'react';
 import { resumeData } from '@/data/resume';
-import { motion } from 'framer-motion';
 import { Button } from './ui/button';
 import Link from 'next/link';
-import { Mail, Linkedin, Github, ExternalLink, FileText, MapPin, Phone } from 'lucide-react';
+import { Mail, Linkedin, Github, FileText, MapPin, Phone } from 'lucide-react';
 
 export function Contact() {
     return (
@@ -27,7 +26,7 @@ export function Contact() {
                                 <p className="text-sm text-muted-foreground">Download my latest resume</p>
                             </div>
                         </div>
-                        <a href="/Resume.pdf" download="Devansh_Sharma_Resume.pdf" className="w-full">
+                        <a href="/resume.pdf" download="Resume.pdf" className="w-full">
                             <Button variant="outline" className="w-full rounded-full h-11 border-border/50 hover:bg-primary hover:text-primary-foreground">
                                 Download Resume
                             </Button>
